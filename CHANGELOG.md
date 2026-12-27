@@ -11,6 +11,10 @@ versions follow [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`,
 the same packed 8.8.16 value the firmware uses for its anti-rollback floor).
 Dev canaries carry a `-dev.<YYYYMMDDhhmm>` prerelease suffix.
 
+## [1.0.6] - 2026-12-27
+
+- More reliable updates and recovery: an update is only kept once the device has really talked to your broker, WiFi rescue mode works again, data comes back by itself as soon as the broker returns, and usage that is no longer current is marked as unavailable instead of being shown as live.
+
 ## [1.0.3] - 2026-11-25
 
 - Soft standby after 5 min without broker contact; wakes when the broker returns.

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "manifest_b64": "eyJrZXlfaWQiOiJlZDI1NTE5LWJmMDgzYWM1IiwibWluX3NlY3VyZV92ZXJzaW9uIjoxNjc3NzIxOSwic2hhMjU2IjoiNzczY2QyNWNkYTU4NzZiZmUzYzA0MWNiZGIzMTQ4MTlkOGU1OTczOGQzNTBjMTI3ZWNlNzQwNzM0NTE3ZjU0NiIsInNpemUiOjIyOTc4NTYsInNrdSI6IlMxIiwidmVyc2lvbiI6IjEuMC4zIn0=",
-  "signature_b64": "wzroqNnd0acQ3rxPojBrXI1U5PVO5hJE1mHn2qZAI38/qNDNmo+lREaWzx+k3j+U3cCYhc2oZxAQ2LDp2ubDBg==",
-  "bin_url": "https://github.com/fractal-manifold/tokenmonitor-ota-releases/releases/download/v1.0.3/tokenmonitor-S1-1.0.3.bin"
+  "version": "1.0.6",
+  "manifest_b64": "eyJrZXlfaWQiOiJlZDI1NTE5LWJmMDgzYWM1IiwibWluX3NlY3VyZV92ZXJzaW9uIjoxNjc3NzIyMiwic2hhMjU2IjoiMWJhZGE1MDllZDk0MjAxY2YwODkyMmJiNzAxZjIzZDBmYzkwN2U2OTkyNDZiMTlhYTg4NWRhMWI5N2M1OGU1MiIsInNpemUiOjIyOTc4NTYsInNrdSI6IlMxIiwidmVyc2lvbiI6IjEuMC42In0=",
+  "signature_b64": "DI9ClSPk/yNkxh5pnTiz7BRuDkQS8l15rj052ds9eo56nivTlDpOFwBovzL2v+ylEL7X7zA3XmEdSIxGTgw+AQ==",
+  "bin_url": "https://github.com/fractal-manifold/tokenmonitor-ota-releases/releases/download/v1.0.6/tokenmonitor-S1-1.0.6.bin"
 }
